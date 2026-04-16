@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-brand-blue: #1E3A8A;
+  --color-brand-accent: #2563EB;
+  --color-brand-yellow: #F59E0B;
+  --color-brand-bg: #F8FAFC;
+  --color-brand-text: #1E293B;
+  --color-brand-muted: #64748B;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[--color-brand-bg] text-[--color-brand-text] antialiased;
+}
+
+.professional-card {
+  @apply bg-white rounded-2xl border border-slate-200 shadow-sm shadow-slate-200/50;
+}
+
+.section-indicator {
+  @apply flex items-center gap-3 font-bold text-lg mb-6;
+}
+
+.section-indicator::before {
+  content: '';
+  @apply w-1 h-5 bg-[--color-brand-blue] rounded-full;
+}
